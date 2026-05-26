@@ -1,10 +1,12 @@
 ---
-title: Living Chronicles
+title: The Lady Luck
 ---
 
-# Welcome to Living Chronicles
+![The Lady Luck banner](/static/LL_banner.webp)
 
-Welcome to the main page of the Living Chronicles living campaign. This campaign is run and maintained by Smokebomb Studios.
+# Welcome to The Lady Luck
+
+Welcome to the main page of the The Lady Luck living campaign. This campaign is run and maintained by us XDD.
 
 ## Ethos
 

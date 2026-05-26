@@ -7,13 +7,13 @@ tags:
 
 # Being a Dungeon Master
 
-If you feel the call to be a dungeon master for Living chronicles Checkout our DM guide.
+If you feel the call to be a dungeon master for The Lady Luck, check out our DM guide.
 
 Link to read more: [Dungeon Master’s Guide](guide)
 
 # Dungeon Master Approval Process (DMA)
 
-This covers the process of becoming a dungeon master in Living chronicles
+This covers the process of becoming a dungeon master in The Lady Luck.
 
 Link to page: [[Guides/Dungeon Master/DMA|Dungeon Master Approval Process]]
 # Extracts from the DMG 2024

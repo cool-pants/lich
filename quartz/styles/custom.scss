@@ -1,5 +1,4 @@
 @use "./base.scss";
-@use "./themes";
 
 h1,
 h2,
@@ -31,4 +30,97 @@ blockquote {
 .tag-link {
   font-variant: small-caps;
   letter-spacing: 0.04em;
+}
+
+.timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding-left: 2.5rem;
+}
+
+.timeline-event {
+  position: relative;
+  margin-bottom: 2.5rem;
+  padding: 0 1.5rem 1.25rem 1.5rem;
+  background-color: var(--lightgray);
+  border: 1px solid var(--secondary);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+
+  & > summary {
+    list-style: none;
+    cursor: pointer;
+    user-select: none;
+    margin: 0 -1.5rem;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--secondary);
+    font-family: var(--titleFont);
+    font-variant: small-caps;
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    border-bottom: 1px solid var(--secondary);
+    border-radius: 5px 5px 0 0;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "▾";
+      margin-left: auto;
+      font-size: 0.75em;
+      transition: transform 0.2s ease;
+    }
+  }
+
+  &:not([open]) {
+    padding-bottom: 0;
+
+    & > summary {
+      border-bottom: none;
+      border-radius: 5px;
+
+      &::after {
+        transform: rotate(-90deg);
+      }
+    }
+  }
+
+  & > :not(summary):first-of-type {
+    margin-top: 1rem;
+  }
+
+  & > :last-child {
+    margin-bottom: 0;
+  }
+
+  // marker dot, sits on the rail
+  &::before {
+    content: "";
+    position: absolute;
+    top: 1.4rem;
+    left: -2.2rem;
+    width: 14px;
+    height: 14px;
+    background-color: var(--secondary);
+    border: 2px solid var(--light);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--secondary);
+    z-index: 1;
+  }
+
+  // rail segment from this marker to the next; last event draws none, so rail terminates at the last dot
+  &:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: calc(1.4rem + 7px);
+    bottom: calc(-2.5rem - 1.4rem - 7px);
+    left: calc(-2.2rem + 6px);
+    width: 2px;
+    background-color: var(--secondary);
+  }
 }

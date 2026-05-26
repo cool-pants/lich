@@ -1,12 +1,12 @@
 ---
-title: Living Chronicles
+title: The Lady Luck
 tags:
   - Guide
 ---
 
-# Welcome to Living Chronicles
+# Welcome to The Lady Luck
 
-Welcome to the main page of the Living Chronicles living campaign. This campaign is run and maintained by Smokebomb Studios.
+Welcome to the main page of The Lady Luck living campaign. This campaign is run and maintained by Smokebomb Studios.
 
 ## Starting Out
 - **[[Guides/Player/index|Player]]** -- Guides for Players

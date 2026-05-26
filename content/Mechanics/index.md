@@ -6,4 +6,4 @@ tags:
 
 # Mechanics
 
-Rules, homebrew systems, and gameplay mechanics for Living Chronicles.
+Rules, homebrew systems, and gameplay mechanics for The Lady Luck.

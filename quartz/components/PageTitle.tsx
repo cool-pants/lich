@@ -7,17 +7,46 @@ const PageTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
   const title = cfg?.pageTitle ?? i18n(cfg.locale).propertyDefaults.title
   const baseDir = pathToRoot(fileData.slug!)
   return (
-    <h2 class={classNames(displayClass, "page-title")}>
-      <a href={baseDir}>{title}</a>
-    </h2>
+    <div class={classNames(displayClass, "page-title-wrapper")}>
+      <a href={baseDir} class="page-title-link" aria-label={title}>
+        <img
+          src={`${baseDir}/static/lady_luck_logo.webp`}
+          alt=""
+          class="page-title-medallion"
+          width="96"
+          height="96"
+        />
+      </a>
+      <h2 class="page-title">
+        <a href={baseDir}>{title}</a>
+      </h2>
+    </div>
   )
 }
 
 PageTitle.css = `
+.page-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+.page-title-link {
+  display: inline-block;
+  line-height: 0;
+}
+.page-title-medallion {
+  width: 96px;
+  height: 96px;
+  display: block;
+  border-radius: 50%;
+}
 .page-title {
   font-size: 1.75rem;
   margin: 0;
   font-family: var(--titleFont);
+  text-align: center;
 }
 `
 
